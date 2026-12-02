@@ -14,7 +14,7 @@ Les paramètres (`k = 21`, seuil de fiabilité = 3) ajustables sont au début de
 
 Résultat attendu : 11 contigs, dont un de 9 928 pb.
 
-## Fichiers principaux
+## Fichiers principaux (dans src)
 
 | Fichier | Rôle |
 |---|---|
