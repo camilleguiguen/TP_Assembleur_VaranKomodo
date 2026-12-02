@@ -1,6 +1,7 @@
 from first_steps import extraire_seqs_fastq, compter_kmers, filtrer_kmers_fiables
 from graph_steps import construire_unitigs
 from final_steps import ecrire_fasta
+from chemins import READS, CONTIGS
 
 
 if __name__ == "__main__":
@@ -8,7 +9,7 @@ if __name__ == "__main__":
     seuil_fiabilite = 3 #si vus au moins 3 fois alors considéré comme kmer fiable (sans erreurs)
 
     #----------ETAPE 1 schéma : Extraire seqs du fastq------------
-    reads = extraire_seqs_fastq("reads.fastq.fq")
+    reads = extraire_seqs_fastq(READS)
     print("Nombre de reads :", len(reads))
     print("Longueur du 1er read :", len(reads[0]))
 
@@ -34,5 +35,5 @@ if __name__ == "__main__":
     print("Longueurs :", sorted([len(u) for u in unitigs], reverse=True))
 
     #----------ETAPE 6 schéma : Écriture des contigs------------
-    nb_contigs = ecrire_fasta(unitigs, "contigs.fa")
+    nb_contigs = ecrire_fasta(unitigs, CONTIGS)
     print(nb_contigs, "contigs écrits dans contigs.fa")

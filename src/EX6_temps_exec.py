@@ -4,6 +4,7 @@ import statistics
 from first_steps import extraire_seqs_fastq, compter_kmers, filtrer_kmers_fiables
 from graph_steps import construire_unitigs
 from final_steps import ecrire_fasta
+from chemins import READS, CONTIGS
 
 NB_EXECUTIONS = 20
 K = 21
@@ -15,7 +16,7 @@ def assembler():
     temps = {}
 
     t = time.perf_counter()
-    reads = extraire_seqs_fastq("reads.fastq.fq")
+    reads = extraire_seqs_fastq(READS)
     temps["1 lecture"] = time.perf_counter() - t
 
     t = time.perf_counter()
@@ -31,7 +32,7 @@ def assembler():
     temps["4-5 unitigs"] = time.perf_counter() - t
 
     t = time.perf_counter()
-    ecrire_fasta(unitigs, "contigs.fa")
+    ecrire_fasta(unitigs, CONTIGS)
     temps["6 ecriture"] = time.perf_counter() - t
 
     return temps

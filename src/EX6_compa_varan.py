@@ -1,5 +1,6 @@
 # Verif sur la ref : chaque contig produit par mon outil est il ds le genome de ref du varan ?
 from first_steps import complement_inverse
+from chemins import REFERENCE, CONTIGS
 
 
 def lire_contigs(mon_fichier_contigs):
@@ -25,8 +26,8 @@ def lire_reference(varan_file):
     return sequence.upper()                  # tt en majuscules, au cas ou
 
 
-reference = lire_reference("varankomodo_reference.fasta")
-contigs = lire_contigs("contigs.fa")
+reference = lire_reference(REFERENCE)
+contigs = lire_contigs(CONTIGS)
 
 trouves = 0  # compteur de contigs retrouvés dans la réf
 for contig in contigs:
