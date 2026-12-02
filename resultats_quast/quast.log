@@ -1,0 +1,133 @@
+/home/camille/.local/bin/quast.py -o resultats_quast -r varankomodo_reference.fasta -l Assembleur de cam,minia contigs.fa minia.contigs.fa
+
+Version: 5.2.0
+
+System information:
+  OS: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39 (linux_64)
+  Python version: 3.12.3
+  CPUs number: 12
+
+Started: 2026-12-02 13:06:53
+
+Logging to /home/camille/tp_quast/resultats_quast/quast.log
+NOTICE: Maximum number of threads is set to 3 (use --threads option to set it manually)
+
+CWD: /home/camille/tp_quast
+Main parameters: 
+  MODE: default, threads: 3, min contig length: 500, min alignment length: 65, min alignment IDY: 95.0, \
+  ambiguity: one, min local misassembly length: 200, min extensive misassembly length: 1000
+
+Reference:
+  /home/camille/tp_quast/varankomodo_reference.fasta ==> varankomodo_reference
+
+Contigs:
+  Pre-processing...
+  1  contigs.fa ==> Assembleur de cam
+  2  minia.contigs.fa ==> minia
+
+2026-12-02 13:06:54
+Running Basic statistics processor...
+  Reference genome:
+    varankomodo_reference.fasta, length = 10624, num fragments = 1, GC % = 44.14
+  Contig files: 
+    1  Assembleur de cam
+    2  minia
+  Calculating N50 and L50...
+    1  Assembleur de cam, N50 = 9928, L50 = 1, auN = 9928.0, Total length = 9928, GC % = 44.08, # N's per 100 kbp =  0.00
+    2  minia, N50 = 9936, L50 = 1, auN = 9936.0, Total length = 9936, GC % = 44.05, # N's per 100 kbp =  0.00
+  Drawing Nx plot...
+    saved to /home/camille/tp_quast/resultats_quast/basic_stats/Nx_plot.pdf
+  Drawing NGx plot...
+    saved to /home/camille/tp_quast/resultats_quast/basic_stats/NGx_plot.pdf
+  Drawing cumulative plot...
+    saved to /home/camille/tp_quast/resultats_quast/basic_stats/cumulative_plot.pdf
+  Drawing GC content plot...
+    saved to /home/camille/tp_quast/resultats_quast/basic_stats/GC_content_plot.pdf
+  Drawing Assembleur de cam GC content plot...
+    saved to /home/camille/tp_quast/resultats_quast/basic_stats/Assembleur de cam_GC_content_plot.pdf
+  Drawing minia GC content plot...
+    saved to /home/camille/tp_quast/resultats_quast/basic_stats/minia_GC_content_plot.pdf
+Done.
+
+2026-12-02 13:06:54
+Running Contig analyzer...
+  1  Assembleur de cam
+  2  minia
+  2  Logging to files /home/camille/tp_quast/resultats_quast/contigs_reports/contigs_report_minia.stdout and contigs_report_minia.stderr...
+  1  Logging to files /home/camille/tp_quast/resultats_quast/contigs_reports/contigs_report_Assembleur-de-cam.stdout and contigs_report_Assembleur-de-cam.stderr...
+  2  Aligning contigs to the reference
+  1  Aligning contigs to the reference
+  2  /home/camille/.local/lib/python3.12/site-packages/quast_libs/minimap2/minimap2 \
+     -c -x asm10 -B5 -O4,16 --no-long-join -r 200 -N 50 -s 65 -z 200 --mask-level \
+     0.9 --min-occ 200 -g 2500 --score-N 2 --cs -t 1 resultats_quast/quast_corrected_input/varankomodo_reference.fasta \
+     resultats_quast/quast_corrected_input/minia.fa > resultats_quast/contigs_reports/minimap_output/minia.coords_tmp \
+     2>> resultats_quast/contigs_reports/contigs_report_minia.stderr
+  1  /home/camille/.local/lib/python3.12/site-packages/quast_libs/minimap2/minimap2 \
+     -c -x asm10 -B5 -O4,16 --no-long-join -r 200 -N 50 -s 65 -z 200 --mask-level \
+     0.9 --min-occ 200 -g 2500 --score-N 2 --cs -t 1 resultats_quast/quast_corrected_input/varankomodo_reference.fasta \
+     resultats_quast/quast_corrected_input/Assembleur-de-cam.fa > resultats_quast/contigs_reports/minimap_output/Assembleur-de-cam.coords_tmp \
+     2>> resultats_quast/contigs_reports/contigs_report_Assembleur-de-cam.stderr
+  2  Analysis is finished.
+  1  Analysis is finished.
+
+
+  Creating total report...
+    saved to /home/camille/tp_quast/resultats_quast/contigs_reports/misassemblies_report.txt, misassemblies_report.tsv, and misassemblies_report.tex
+  Transposed version of total report...
+    saved to /home/camille/tp_quast/resultats_quast/contigs_reports/transposed_report_misassemblies.txt, transposed_report_misassemblies.tsv, and transposed_report_misassemblies.tex
+  Creating total report...
+    saved to /home/camille/tp_quast/resultats_quast/contigs_reports/unaligned_report.txt, unaligned_report.tsv, and unaligned_report.tex
+  Drawing misassemblies by types plot...
+    saved to /home/camille/tp_quast/resultats_quast/contigs_reports/misassemblies_plot.pdf
+  Drawing misassemblies FRCurve plot...
+    saved to /home/camille/tp_quast/resultats_quast/contigs_reports/misassemblies_frcurve_plot.pdf
+Done.
+
+2026-12-02 13:06:55
+Running NA-NGA calculation...
+  1  Assembleur de cam, Largest alignment = 9928, NA50 = 9928, NGA50 = 9928, LA50 = 1, LGA50 = 1
+  2  minia, Largest alignment = 9936, NA50 = 9936, NGA50 = 9936, LA50 = 1, LGA50 = 1
+  Drawing cumulative plot...
+    saved to /home/camille/tp_quast/resultats_quast/aligned_stats/cumulative_plot.pdf
+  Drawing NAx plot...
+    saved to /home/camille/tp_quast/resultats_quast/aligned_stats/NAx_plot.pdf
+  Drawing NGAx plot...
+    saved to /home/camille/tp_quast/resultats_quast/aligned_stats/NGAx_plot.pdf
+Done.
+
+2026-12-02 13:06:55
+Running Genome analyzer...
+  NOTICE: No file with genomic features were provided. Use the --features option if you want to specify it.
+
+  NOTICE: No file with operons were provided. Use the -O option if you want to specify it.
+  1  Assembleur de cam
+  2  minia
+  1  Analysis is finished.
+  2  Analysis is finished.
+  Drawing Genome fraction, % histogram...
+    saved to /home/camille/tp_quast/resultats_quast/genome_stats/genome_fraction_histogram.pdf
+Done.
+
+NOTICE: Genes are not predicted by default. Use --gene-finding or --glimmer option to enable it.
+
+2026-12-02 13:06:55
+Creating large visual summaries...
+This may take a while: press Ctrl-C to skip this step..
+  1 of 2: Creating PDF with all tables and plots...
+  2 of 2: Creating Icarus viewers...
+Done
+
+2026-12-02 13:06:56
+RESULTS:
+  Text versions of total report are saved to /home/camille/tp_quast/resultats_quast/report.txt, report.tsv, and report.tex
+  Text versions of transposed total report are saved to /home/camille/tp_quast/resultats_quast/transposed_report.txt, transposed_report.tsv, and transposed_report.tex
+  HTML version (interactive tables and plots) is saved to /home/camille/tp_quast/resultats_quast/report.html
+  PDF version (tables and plots) is saved to /home/camille/tp_quast/resultats_quast/report.pdf
+  Icarus (contig browser) is saved to /home/camille/tp_quast/resultats_quast/icarus.html
+  Log is saved to /home/camille/tp_quast/resultats_quast/quast.log
+
+Finished: 2026-12-02 13:06:56
+Elapsed time: 0:00:02.929166
+NOTICEs: 4; WARNINGs: 1; non-fatal ERRORs: 0
+
+Thank you for using QUAST!

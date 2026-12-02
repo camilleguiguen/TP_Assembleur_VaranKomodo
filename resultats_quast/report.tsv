@@ -1,0 +1,55 @@
+Assembly	Assembleur de cam	minia
+# contigs (>= 0 bp)	11	4
+# contigs (>= 1000 bp)	1	1
+# contigs (>= 5000 bp)	1	1
+# contigs (>= 10000 bp)	0	0
+# contigs (>= 25000 bp)	0	0
+# contigs (>= 50000 bp)	0	0
+Total length (>= 0 bp)	10321	10187
+Total length (>= 1000 bp)	9928	9936
+Total length (>= 5000 bp)	9928	9936
+Total length (>= 10000 bp)	0	0
+Total length (>= 25000 bp)	0	0
+Total length (>= 50000 bp)	0	0
+# contigs	1	1
+Largest contig	9928	9936
+Total length	9928	9936
+Reference length	10624	10624
+GC (%)	44.08	44.05
+Reference GC (%)	44.14	44.14
+N50	9928	9936
+NG50	9928	9936
+N90	9928	9936
+NG90	9928	9936
+auN	9928.0	9936.0
+auNG	9277.6	9292.6
+L50	1	1
+LG50	1	1
+L90	1	1
+LG90	1	1
+# misassemblies	0	0
+# misassembled contigs	0	0
+Misassembled contigs length	0	0
+# local misassemblies	0	0
+# scaffold gap ext. mis.	0	0
+# scaffold gap loc. mis.	0	0
+# unaligned mis. contigs	0	0
+# unaligned contigs	0 + 0 part	0 + 0 part
+Unaligned length	0	0
+Genome fraction (%)	93.449	93.524
+Duplication ratio	1.000	1.000
+# N's per 100 kbp	0.00	0.00
+# mismatches per 100 kbp	0.00	0.00
+# indels per 100 kbp	0.00	0.00
+Largest alignment	9928	9936
+Total aligned length	9928	9936
+NA50	9928	9936
+NGA50	9928	9936
+NA90	9928	9936
+NGA90	9928	9936
+auNA	9928.0	9936.0
+auNGA	9277.6	9292.6
+LA50	1	1
+LGA50	1	1
+LA90	1	1
+LGA90	1	1
